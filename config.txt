@@ -1,0 +1,11 @@
+my_test_run
+[Amblyomma, Dermacentor, Ixodes]
+/home/richard/Desktop/Work/Projects/NinaTick/training
+/home/richard/Desktop/Work/Projects/NinaTick/validation
+0.004
+0.9
+10
+32
+True
+True
+True
